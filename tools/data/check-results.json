@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-29T18:49:34.994Z",
+ "checkedAt": "2026-11-30T04:12:17.080Z",
  "kstDate": "2026-11-30",
  "base": "https://salpim.pages.dev",
  "total": 96,
@@ -42,13 +42,13 @@
    "group": "① 사이트 접속",
    "name": "첫 페이지 열림",
    "ok": true,
-   "detail": "344ms"
+   "detail": "365ms"
   },
   {
    "group": "① 사이트 접속",
    "name": "첫 페이지 속도",
    "ok": true,
-   "detail": "344ms (기준 4초)"
+   "detail": "365ms (기준 4초)"
   },
   {
    "group": "② 휴대폰 화면",
@@ -132,13 +132,13 @@
    "group": "① 사이트 접속",
    "name": "샘플 음식점 열림",
    "ok": true,
-   "detail": "219ms"
+   "detail": "234ms"
   },
   {
    "group": "① 사이트 접속",
    "name": "샘플 음식점 속도",
    "ok": true,
-   "detail": "219ms (기준 4초)"
+   "detail": "234ms (기준 4초)"
   },
   {
    "group": "② 휴대폰 화면",
@@ -222,13 +222,13 @@
    "group": "① 사이트 접속",
    "name": "샘플 학원 열림",
    "ok": true,
-   "detail": "109ms"
+   "detail": "252ms"
   },
   {
    "group": "① 사이트 접속",
    "name": "샘플 학원 속도",
    "ok": true,
-   "detail": "109ms (기준 4초)"
+   "detail": "252ms (기준 4초)"
   },
   {
    "group": "② 휴대폰 화면",
@@ -312,13 +312,13 @@
    "group": "① 사이트 접속",
    "name": "샘플 병원 열림",
    "ok": true,
-   "detail": "239ms"
+   "detail": "288ms"
   },
   {
    "group": "① 사이트 접속",
    "name": "샘플 병원 속도",
    "ok": true,
-   "detail": "239ms (기준 4초)"
+   "detail": "288ms (기준 4초)"
   },
   {
    "group": "② 휴대폰 화면",
@@ -402,13 +402,13 @@
    "group": "① 사이트 접속",
    "name": "샘플 회사 열림",
    "ok": true,
-   "detail": "206ms"
+   "detail": "247ms"
   },
   {
    "group": "① 사이트 접속",
    "name": "샘플 회사 속도",
    "ok": true,
-   "detail": "206ms (기준 4초)"
+   "detail": "247ms (기준 4초)"
   },
   {
    "group": "② 휴대폰 화면",
@@ -546,13 +546,13 @@
    "group": "기능 동작",
    "name": "음식점 '지금 영업 중' 표시",
    "ok": true,
-   "detail": "쉬는 시간, 11:00에 다시 시작"
+   "detail": "지금 영업 중, 15:00까지"
   },
   {
    "group": "기능 동작",
    "name": "병원 '오늘 진료' 안내판",
    "ok": true,
-   "detail": "점심시간, 09:00에 다시 시작 / 09:00 ~ 18:30"
+   "detail": "점심시간, 14:00에 다시 시작 / 09:00 ~ 18:30"
   },
   {
    "group": "기능 동작",
